@@ -1,68 +1,49 @@
 # 🎃 Halloween Quest for Isa
 
-一个互动式万圣节生日祝福网页体验项目，使用 Next.js + TypeScript + TailwindCSS + Framer Motion 构建。
+一个互动式万圣节生日祝福网页体验项目，为班班的 27 岁生日特别制作。
+
+使用 Next.js + TypeScript + TailwindCSS + Framer Motion 构建。
+
+## 🌐 在线访问
+
+**线上网站**：https://yangsyisabel-gif.github.io/halloween-quest-for-isa/
 
 ## ✨ 功能特色
 
 - 🎬 四个主要阶段的互动式体验
 - 📝 打字机效果文字动画
-- 🎵 自动切换背景音乐
+- 🎵 自动切换背景音乐（万圣节 → 生日）
 - 🎨 流畅的页面过渡动画
-- 🖼️ 动态背景图片切换
+- 🖼️ 动态 GIF 背景
+- 🎯 互动式答题系统
+- 💌 温馨的生日祝福信件
 
-## 🚀 快速开始
-
-### 1. 安装依赖
+## 🚀 快速开始（3 步）
 
 ```bash
+# 1. 克隆项目
+git clone https://github.com/yangsyisabel-gif/halloween-quest-for-isa.git
+cd halloween-quest-for-isa
+
+# 2. 安装依赖
 npm install
-# 或
-yarn install
-# 或
-pnpm install
-```
 
-### 2. 准备媒体文件
-
-**重要**：请将以下媒体文件复制到 `public` 目录下：
-
-- `万圣节.gif` (或 `万圣节.mp4`)
-- `万圣节.mp3`
-- `过生日.gif` (或 `过生日.mp4`)
-- `过生日.mp3`
-
-文件结构应该如下：
-
-```
-halloween-quest/
-├── public/
-│   ├── 万圣节.gif
-│   ├── 万圣节.mp3
-│   ├── 过生日.gif
-│   └── 过生日.mp3
-├── app/
-├── package.json
-└── ...
-```
-
-### 3. 运行开发服务器
-
-```bash
+# 3. 运行项目
 npm run dev
-# 或
-yarn dev
-# 或
-pnpm dev
 ```
 
-在浏览器中打开 [http://localhost:3000](http://localhost:3000) 查看效果。
+然后在浏览器打开：http://localhost:3000
 
-### 4. 构建生产版本
+### 📖 详细本地运行指南
 
-```bash
-npm run build
-npm start
-```
+如果遇到任何问题，请查看：**[本地运行指南.md](./本地运行指南.md)**
+
+包含：
+- ✅ 前置要求检查
+- ✅ 详细安装步骤
+- ✅ 常见问题解决
+- ✅ 不同操作系统的说明
+- ✅ 故障排查指南
 
 ## 📖 项目阶段说明
 
